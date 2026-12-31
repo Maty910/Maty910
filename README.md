@@ -8,7 +8,7 @@
   <a href="https://mchacon.dev"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.upwork.com/freelancers/~011a5aa13bf5856d28"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
   <a href="https://www.linkedin.com/in/matias-chacon-t934/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:contacto@mchacon.dev"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=8B5CF6&logoWidth=20" alt="Email" /></a>
+  <a href="mailto:contact@mchacon.dev"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=8B5CF6&logoWidth=20" alt="Email" /></a>
 </div>
 
 <br />
@@ -84,7 +84,7 @@
 
 ### Let's build something
 
-<a href="mailto:contacto@mchacon.dev">
+<a href="mailto:contact@mchacon.dev">
   <img src="https://img.shields.io/badge/Start_a_project-8B5CF6?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Start a project" />
 </a>
 
